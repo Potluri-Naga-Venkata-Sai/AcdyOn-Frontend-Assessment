@@ -15,7 +15,7 @@ export default function Contact() {
         <div className="max-w-2xl mx-auto bg-surface backdrop-blur-md border border-border rounded-2xl p-6 md:p-8 text-left flex flex-col md:flex-row gap-8 items-center md:items-start shadow-2xl transition-all hover:border-accent/30 hover:shadow-[0_0_30px_rgba(34,197,94,0.1)]">
           <div className="w-32 h-32 md:w-40 md:h-40 shrink-0">
             <img 
-              src="https://github.com/Potluri-Naga-Venkata-Sai.png" 
+              src="/profile.jpeg" 
               alt="Naga Venkata Sai Potluri" 
               className="w-full h-full object-cover rounded-xl border-2 border-accent"
             />
