@@ -22,13 +22,13 @@ export default function Hero() {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4">
-            <button className="inline-flex justify-center items-center gap-2 bg-accent/10 border border-accent/20 hover:bg-accent/20 text-accent font-mono font-medium py-3 px-8 rounded-md transition-all duration-200">
+            <a href="#contact" className="inline-flex justify-center items-center gap-2 bg-accent/10 border border-accent/20 hover:bg-accent/20 text-accent font-mono font-medium py-3 px-8 rounded-md transition-all duration-200">
               <Mic size={18} />
               Start Transcribing
-            </button>
-            <button className="inline-flex justify-center items-center bg-surface border border-border text-ink-primary font-mono font-medium py-3 px-8 rounded-md transition-colors hover:bg-white/5">
+            </a>
+            <a href="https://github.com/Potluri-Naga-Venkata-Sai/AcdyOn-Frontend-Assessment" target="_blank" rel="noopener noreferrer" className="inline-flex justify-center items-center bg-surface border border-border text-ink-primary font-mono font-medium py-3 px-8 rounded-md transition-colors hover:bg-surface/80">
               View Documentation
-            </button>
+            </a>
           </div>
           
           <div className="mt-8 flex items-center gap-2 font-mono text-xs text-ink-muted">
