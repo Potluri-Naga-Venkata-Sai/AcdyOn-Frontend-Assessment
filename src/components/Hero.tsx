@@ -26,8 +26,11 @@ export default function Hero() {
               <Mic size={18} />
               Start Transcribing
             </a>
-            <a href="https://github.com/Potluri-Naga-Venkata-Sai/AcdyOn-Frontend-Assessment" target="_blank" rel="noopener noreferrer" className="inline-flex justify-center items-center bg-surface border border-border text-ink-primary font-mono font-medium py-3 px-8 rounded-md transition-colors hover:bg-surface/80">
-              View Documentation
+            <a href="https://github.com/Potluri-Naga-Venkata-Sai/AcdyOn-Frontend-Assessment" target="_blank" rel="noopener noreferrer" className="group relative overflow-hidden inline-flex justify-center items-center bg-surface border border-border text-ink-primary font-mono font-medium py-3 px-8 rounded-md transition-all duration-300 hover:border-accent/40 hover:shadow-[0_0_20px_rgba(34,197,94,0.15)]">
+              <div className="absolute inset-0 flex h-full w-full justify-center [transform:skew(-12deg)_translateX(-150%)] group-hover:duration-1000 group-hover:[transform:skew(-12deg)_translateX(150%)]">
+                <div className="relative h-full w-8 bg-white/20 dark:bg-white/10" />
+              </div>
+              <span className="relative z-10">View Documentation</span>
             </a>
           </div>
           

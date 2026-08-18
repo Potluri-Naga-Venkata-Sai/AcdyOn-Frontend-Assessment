@@ -34,10 +34,10 @@ function App() {
 
         {/* Logo and Theme Toggle */}
         <div className="absolute top-4 md:top-6 left-0 right-0 px-4 md:px-6 flex justify-between items-center max-w-7xl mx-auto pointer-events-none">
-          <div className="flex items-center gap-2 text-ink-primary font-mono font-bold text-lg md:text-xl tracking-tight pointer-events-auto">
+          <a href="#home" className="flex items-center gap-2 text-ink-primary font-mono font-bold text-lg md:text-xl tracking-tight pointer-events-auto hover:text-accent transition-colors">
             <div className="w-2.5 h-2.5 md:w-3 md:h-3 bg-accent rounded-sm rotate-45 shadow-[0_0_10px_rgba(34,197,94,0.5)]"></div>
             Fieldnote
-          </div>
+          </a>
 
           <button 
             onClick={toggleTheme}
