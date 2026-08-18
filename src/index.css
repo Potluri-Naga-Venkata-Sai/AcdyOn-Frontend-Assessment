@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: var(--theme-canvas);
+  --color-surface: var(--theme-surface);
+  --color-ink-primary: var(--theme-ink-primary);
+  --color-ink-muted: var(--theme-ink-muted);
+  --color-accent: var(--theme-accent);
+  --color-accent-hover: var(--theme-accent-hover);
+  --color-border: var(--theme-border);
+
+  --font-display: "Inter", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "Space Mono", monospace;
+}
+
+:root {
+  --theme-canvas: #0a0a0a;
+  --theme-surface: rgba(20, 20, 20, 0.7);
+  --theme-ink-primary: #ffffff;
+  --theme-ink-muted: #9ca3af;
+  --theme-accent: #22c55e; /* Neon Green */
+  --theme-accent-hover: #16a34a;
+  --theme-border: #222222;
+}
+
+.light {
+  --theme-canvas: #f8fafc;
+  --theme-surface: rgba(255, 255, 255, 0.7);
+  --theme-ink-primary: #0f172a;
+  --theme-ink-muted: #64748b;
+  --theme-accent: #16a34a; 
+  --theme-accent-hover: #15803d;
+  --theme-border: #e2e8f0;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink-primary);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  ::selection {
+    background-color: var(--color-accent);
+    color: #000000;
+  }
+}
+
+/* Background Grid Pattern */
+.bg-grid-pattern {
+  background-image: 
+    linear-gradient(to right, var(--theme-border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--theme-border) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+
